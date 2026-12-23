@@ -54,8 +54,8 @@ jobs:
                   applicationId 'com.alerta.velocidade'
                   minSdk 26
                   targetSdk 34
-                  versionCode 28
-                  versionName '6.6'
+                  versionCode 29
+                  versionName '6.7'
               }
               // Assinatura fixa (gravada pelo passo "Assinatura fixa" a partir do secret)
               signingConfigs {
@@ -1334,7 +1334,7 @@ jobs:
                   int[] a = fila.poll();
                   if (a == null) { ocupado = false; soltarFoco(); return; }
                   ocupado = true;
-                  int id = getResources().getIdentifier(a[0] < 0 ? "vradar" : "v" + a[0], "raw", getPackageName());
+                  int id = getResources().getIdentifier(a[0] == REDUZA ? "vreduza" : a[0] < 0 ? "vradar" : "v" + a[0], "raw", getPackageName());
                   AudioAttributes attrs = new AudioAttributes.Builder()
                       .setUsage(AudioAttributes.USAGE_ASSISTANCE_NAVIGATION_GUIDANCE)
                       .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
@@ -1415,12 +1415,50 @@ jobs:
                   rLat = la; rLon = lo; rLim = li; rPortatil = po; rNaoOficial = no; rAno = an;
               }
 
+              // ---- "Reduza": acima do limite do radar, uma vez antes e uma vez logo depois de passar ----
+              static final int REDUZA = -2;          // código do audio/reduza.mp3 na fila de vozes
+              static final float DEPOIS_M = 150;     // até onde, depois do radar, ainda avisa
+              static final float PASSOU_M = 60;      // só conta como "passou" se chegou a esta distância dele
+              int seguindo = -1;                     // radar anunciado que está sendo acompanhado
+              float menorDist;
+              boolean passou, reduzaAntes, reduzaDepois;
+
+              void seguirRadar(int i) {
+                  seguindo = i;
+                  menorDist = Float.MAX_VALUE;
+                  passou = reduzaAntes = reduzaDepois = false;
+              }
+
+              void verificarReduza(Location loc, float v) {
+                  if (seguindo < 0 || rLat == null) return;
+                  float[] res = new float[2];
+                  Location.distanceBetween(loc.getLatitude(), loc.getLongitude(), rLat[seguindo], rLon[seguindo], res);
+                  menorDist = Math.min(menorDist, res[0]);
+                  if (loc.hasBearing() && loc.getSpeed() > 3) {
+                      double dif = Math.abs((((res[1] - loc.getBearing()) % 360) + 540) % 360 - 180);
+                      if (dif > 90) {
+                          // Ficou para trás sem chegar perto: virou em outra via, não passou pelo radar
+                          if (menorDist > PASSOU_M) { seguindo = -1; return; }
+                          passou = true;
+                      }
+                  }
+                  if (res[0] > (passou ? DEPOIS_M : REARME_M)) { seguindo = -1; return; }
+                  // Radar sem velocidade na base: usa o limite da via, se for conhecido
+                  int limite = rLim[seguindo] > 0 ? rLim[seguindo] : forcar ? -1 : limVia;
+                  // Espera a voz atual ("Radar 200 metros, sessenta") terminar antes de falar
+                  if (limite <= 0 || Math.round(v) <= limite || ocupado) return;
+                  if (passou ? reduzaDepois : reduzaAntes) return;
+                  if (passou) reduzaDepois = true; else reduzaAntes = true;
+                  alertar(REDUZA, 3, ToneGenerator.TONE_PROP_BEEP2);
+              }
+
               // Avisa uma vez por radar que esteja à frente e a até 200 m. O radar do sentido
               // oposto, logo ao lado, é marcado junto para não avisar duas vezes.
               void verificarRadares(Location loc) {
                   if (recarregarRadares) {
                       recarregarRadares = false;
                       rLat = null;
+                      seguindo = -1; // os índices mudam com a base nova
                       avisados.clear();
                       carregarRadares();
                   }
@@ -1451,6 +1489,7 @@ jobs:
                       Location.distanceBetween(rLat[alvo], rLon[alvo], rLat[j], rLon[j], res);
                       if (res[0] < 150) avisados.add(j);
                   }
+                  seguirRadar(alvo);
                   // "Radar 200 metros" + o limite falado ("sessenta"), se houver locução para ele
                   alertar(-1, 2, ToneGenerator.TONE_PROP_BEEP2);
                   if (rLim[alvo] > 0) alertar(rLim[alvo], 0, ToneGenerator.TONE_PROP_BEEP);
@@ -1465,7 +1504,7 @@ jobs:
                   float v = loc.getSpeed() * 3.6f;
                   kmh = v;
                   if (v >= MOVENDO_KMH) ultimoMovimento = System.currentTimeMillis();
-                  if (alertarRadar) verificarRadares(loc);
+                  if (alertarRadar) { verificarRadares(loc); verificarReduza(loc, v); }
 
                   // Limite da via vencido (sem atualização recente)? Volta aos limites fixos.
                   if (limVia > 0 && System.currentTimeMillis() - ultimoSucesso > VALIDADE_MS) {

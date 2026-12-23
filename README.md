@@ -63,6 +63,9 @@ Os limites e as Configurações só podem ser alterados com o alerta **parado**.
 - Quando um radar **à sua frente** chega a **200 m**, o app fala
   **"Radar 200 metros"** seguido do limite do radar (ex.: "sessenta").
 - Cada radar é avisado uma vez; o do sentido oposto, ao lado, não repete o aviso.
+- **"Reduza"**: se você estiver acima do limite do radar, o app avisa uma vez na aproximação e mais uma
+  logo depois de passar (até 150 m), se ainda estiver acima. Radar sem velocidade na base usa o limite da via;
+  sem nenhum dos dois, esse aviso não toca.
 - Fontes incluídas (cerca de 4.960 radares):
 
 | Fonte | Cobertura |
@@ -126,6 +129,7 @@ está dentro desse arquivo.
 Arquivos em [`audio/`](audio/), em MP3:
 - `NN.mp3` — fala o número NN (ex.: `60.mp3` → "sessenta").
 - `radar.mp3` — "Radar 200 metros".
+- `reduza.mp3` — aviso de velocidade acima do limite do radar.
 
 Para adicionar uma velocidade, coloque `audio/NN.mp3` e faça push. Para converter de WAV:
 
