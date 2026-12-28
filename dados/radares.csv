@@ -1358,75 +1358,11 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -12.68287,-38.30642,60,BA-535,4+400m,Camaçari,,SEINFRA-BA
 -12.63159,-38.34642,80,BA-093,19+000m,Dias D'Ávila,,SEINFRA-BA
 -12.53335,-38.3077,80,BA-093,32+000m,Mata De São João,,SEINFRA-BA
--19.830104,-43.941686,70,"Av. Cristiano Machado, oposto ao 10732",,bairro/centro,,PBH
--19.82534,-43.944001,70,"Av. Cristiano Machado, oposto ao 11288",,bairro/centro,,PBH
--19.834834,-43.940091,70,"Av. Cristiano Machado, esquina com Rua Olivia Maria de Jesus",,centro/bairro,,PBH
--19.8507,-43.933906,60,"Av. Cristiano Machado, 9309",,barro/centro,,PBH
--19.849163,-43.91958,60,"Av. Risoleta Neves, 1845",,bairro/centro,,PBH
--19.849415,-43.919547,60,"Av. Risoleta Neves, 1830",,centro/bairro,,PBH
--19.849411,-43.919551,60,"Av. Risoleta Neves, 1830",,centro/bairro,,PBH
--19.8259,-43.956198,60,"Av. Dom Pedro I, 2600",,centro/bairro,,PBH
--19.829419,-43.961661,60,"Av. Dom Pedro I, 1856 (Pista MOVE)",,centro/bairro,,PBH
--19.840675,-43.967386,30,"Av. Dom Pedro I, oposto ao 402 (Pista MOVE)",,bairro/centro,,PBH
--19.844325,-43.966256,30,"Av. Dom Pedro I, 15 (Pista MOVE)",,centro/bairro,,PBH
--19.849281,-43.965356,60,"Av. Presidente Antônio Carlos, oposto ao 8281",,centro/bairro,,PBH
--19.849603,-43.965155,60,"Av. Presidente Antônio Carlos, oposto ao 8271 (Pista MOVE)",,centro/bairro,,PBH
--19.849483,-43.96565,60,"Av. Presidente Antônio Carlos, 8281 (Pista MOVE)",,bairro/centro,,PBH
--19.930914,-43.969985,60,"Av. Amazonas, 3960",,centro/bairro,,PBH
--19.931027,-43.970073,60,"Av. Amazonas, 3995",,bairro/centro,,PBH
--19.970345,-43.997071,60,"Av. Waldyr Soeiro Emrich, 437",,Barreiro/Betânia,,PBH
--19.970584,-43.998622,60,"Av. Waldyr Soeiro Emrich, oposto ao 498",,Betânia/Barreiro,,PBH
--19.956058,-43.958044,60,"Av. Raja Gabaglia, 2226",,centro/bairro,,PBH
--19.930579,-43.981525,60,"Av. Amazonas, nº 5.385",,Bairro/Centro,,PBH
--19.935176,-43.993657,60,"Av. Amazonas, nº 6.825",,Bairro/Centro,,PBH
--19.938265,-43.999908,60,"Av. Amazonas, nº 7.675",,Bairro/Centro,,PBH
--19.917191,-43.965445,60,"Av. Teresa Cristina, nº 888",,Centro/Bairro,,PBH
--19.923478,-43.978253,60,"Av. Teresa Cristina, a 100 metros da rua Costa Senna",,Centro/Bairro,,PBH
--19.893841,-43.924245,60,"Av. José Cândido da Silveira, 330",,Centro/Bairro,,PBH
--19.885923,-43.917939,60,"Av. José Cândido da Silveira, a 416 metros da Rua João das Chagas",,Bairro/Centro,,PBH
--19.879403,-43.917536,60,"Av. Pastor Anselmo Silvestre, a 34 metros da Rua Patolândia",,São Paulo/Santa Inês,,PBH
--19.879111,-43.917569,60,"Av. Pastor Anselmo Silvestre, a 57 metros da Rua Onisio",,Santa Inês/São Paulo,,PBH
--19.844931,-43.966063,60,"Av. Dom Pedro I, esquina com Rua Luís Bento",,Centro/Bairro,,PBH
--19.860449,-43.962948,60,"Av. Antônio Abrahão Caram, 242",,Liberdade/São Luiz,,PBH
--19.914202,-43.995486,40,"Av. Ivaí, 214",,Centro/Bairro,,PBH
--19.963703,-43.963228,60,"Av. Barão Homem de Melo, oposto ao 3191",,Nova Suissa/Estoril,,PBH
--19.97383,-44.013397,60,"Av. Olinto Meireles, 308",,Barreiro/Cardoso,,PBH
--19.973775,-44.013182,60,"Av. Olinto Meireles, oposto ao 316",,Cardoso/Barreiro,,PBH
--19.839151,-43.936737,70,"Av. Cristiano Machado, 10040",,centro/bairro,,PBH
--19.839147,-43.936732,70,"Av. Cristiano Machado, 10040",,centro/bairro,,PBH
--19.826991,-43.94295,70,"Av. Cristiano Machado, 11076",,centro/bairro,,PBH
--19.826987,-43.942946,70,"Av. Cristiano Machado, 11076",,centro/bairro,,PBH
--19.956292,-43.957743,60,"Av. Raja Gabaglia, 2271",,bairro/centro,,PBH
--19.919906,-43.920696,60,"Av. dos Andradas,oposto ao 3000",,bairro/centro,,PBH
--19.900876,-43.993864,50,"Av. João XXIII, 1233",,Jardim Alvorada/Alípio de Melo,,PBH
--19.901045,-43.993888,50,"Av. João XXIII, oposto ao 1233",,Alípio de Melo/Jardim Alvorada,,PBH
--19.925196,-44.004489,40,"Av. Vereador Cicero Ildefonso, 403",,bairro/centro,,PBH
--19.925157,-44.002693,40,"Av. Vereador Cicero Ildefonso, 953",,bairro/centro,,PBH
--19.947907,-43.987246,60,"Av. Teresa Cristina, 6468",,centro/bairro,,PBH
--19.947893,-43.986807,60,"Av. Teresa Cristina, 8099",,bairro/centro,,PBH
--19.873338,-43.976827,60,"Av. Presidente Carlos Luz, oposto ao 4269",,centro/bairro,,PBH
--19.882494,-43.975364,60,"Av. Presidente Carlos Luz, 3553",,bairro/centro,,PBH
--19.882477,-43.975236,60,"Av. Presidente Carlos Luz, 4156",,centro/bairro,,PBH
--19.931468,-43.993798,60,"Av. Presidente Juscelino Kubitschek, 5195 - Pista Interna",,Contagem/Belo Horizonte,,PBH
--19.932207,-43.994456,60,"Av. Presidente Juscelino Kubitschek, 5190",,Belo Horizonte/Contagem,,PBH
--19.934638,-44.004607,60,"Av. Presidente Juscelino Kubitschek, 6585 - Pista Externa",,Contagem/Belo Horizonte,,PBH
--19.906626,-43.943633,60,"Av. Presidente Antônio Carlos, 561",,bairro/centro,,PBH
--19.896795,-43.948771,60,"Av. Presidente Antônio Carlos, 1694 (Pista MOVE)",,centro/bairro,,PBH
--19.881957,-43.951021,60,"Av. Presidente Antônio Carlos, 3451 (Pista MOVE)",,bairro/centro,,PBH
--19.874018,-43.953789,60,"Av. Presidente Antônio Carlos, oposto ao 4013 (Pista MOVE)",,centro/bairro,,PBH
--19.932824,-44.019719,60,"Av. Presidente Juscelino Kubitschek, 7201 - Pista Externa",,Contagem/Belo Horizonte,,PBH
--19.932725,-44.01978,60,"Av. Presidente Juscelino Kubitschek, 7201 - Pista Interna",,Contagem/Belo Horizonte,,PBH
--19.865566,-43.956865,60,"Av. Presidente Antônio Carlos, 6472",,Centro/Bairro,,PBH
--19.865974,-43.957079,60,"Av. Presidente Antônio Carlos, 6627",,Bairro/Centro,,PBH
--19.89343,-43.922469,60,"Av. José Cândido da Silveira, 509",,Bairro/Centro,,PBH
--19.884273,-43.916148,60,"Av. José Cândido da Silveira, 1500",,Centro/Bairro,,PBH
--19.976302,-44.004233,60,"Av. Waldyr Soeiro Emrich, a 87 metros da Av. Adão Alves de Souza",,Betânia/Diamante,,PBH
--19.917346,-43.965532,60,Av. Teresa Cristina oposto ao 888,,Bairro/Centro,,PBH
--19.927933,-43.982877,60,"Av. Teresa Cristina, oposto ao nº 3.826",,Bairro/Centro,,PBH
 -19.930546,-43.981694,60,"Av. Amazonas, 5400",,Centro/Bairro,,PBH
 -19.93528,-43.993781,60,"Av. Amazonas, 6900",,Centro/Bairro,,PBH
 -19.938333,-44.000196,60,"Av. Amazonas, 7800",,Centro/Bairro,,PBH
 -19.94733,-44.007327,60,Av. Amazonas a 90 metros da R. São Carlos,,Bairro/Centro,,PBH
+-19.963693,-43.96321,60,"Av. Barão Homem de Melo, 3191",,Estoril/Nova Suissa,,PBH
 -19.860677,-43.963571,60,"Av. Antônio Abrahão Caram, a 42 metros da Rua Alexandre Barbosa",,São Luiz/Liberdade,,PBH
 -19.974022,-44.008599,60,"Av. Deputado Álvaro Antônio, a 260 metros da Av. Adão Alves de Souza",,Betânia/Barreiro,,PBH
 -19.991466,-44.015586,60,"Av. Waldyr Soeiro Emrich, a 35 metros da Rua Eustáquio de Jesus do Nascimento",,Diamante/Milionários,,PBH
@@ -1483,9 +1419,73 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.917645,-43.949053,60,"Av. do Contorno, oposto ao 10812",,Centro/Barro Preto,,PBH
 -19.913334,-43.947226,60,"Av. Nossa Senhora de Fátima, 1784",,Centro/Bairro,,PBH
 -19.91408,-43.936694,60,"Av. do Contorno, 629",,Centro/Barro Preto,,PBH
+-19.865974,-43.957076,60,"Av. Presidente Antônio Carlos, 6627",,Bairro/Centro,,PBH
 -19.86592,-43.956981,60,"Av. Presidente Antônio Carlos, 6627 (Pista MOVE)",,Bairro/Centro,,PBH
 -19.85561,-43.960967,60,"Av. Presidente Antônio Carlos, 7665",,Bairro/Centro,,PBH
 -19.855581,-43.960854,60,"Av. Presidente Antônio Carlos, 7665 (Pista MOVE)",,Bairro/Centro,,PBH
+-19.89343,-43.922469,60,"Av. José Cândido da Silveira, 509",,Bairro/Centro,,PBH
+-19.884273,-43.916148,60,"Av. José Cândido da Silveira, 1500",,Centro/Bairro,,PBH
+-19.976302,-44.004233,60,"Av. Waldyr Soeiro Emrich, a 87 metros da Av. Adão Alves de Souza",,Betânia/Diamante,,PBH
+-19.917346,-43.965532,60,Av. Teresa Cristina oposto ao 888,,Bairro/Centro,,PBH
+-19.927933,-43.982877,60,"Av. Teresa Cristina, oposto ao nº 3.826",,Bairro/Centro,,PBH
+-19.830104,-43.941686,70,"Av. Cristiano Machado, oposto ao 10732",,bairro/centro,,PBH
+-19.82534,-43.944001,70,"Av. Cristiano Machado, oposto ao 11288",,bairro/centro,,PBH
+-19.834834,-43.940091,70,"Av. Cristiano Machado, esquina com Rua Olivia Maria de Jesus",,centro/bairro,,PBH
+-19.8507,-43.933906,60,"Av. Cristiano Machado, 9309",,barro/centro,,PBH
+-19.849163,-43.91958,60,"Av. Risoleta Neves, 1845",,bairro/centro,,PBH
+-19.849415,-43.919547,60,"Av. Risoleta Neves, 1830",,centro/bairro,,PBH
+-19.849411,-43.919551,60,"Av. Risoleta Neves, 1830",,centro/bairro,,PBH
+-19.8259,-43.956198,60,"Av. Dom Pedro I, 2600",,centro/bairro,,PBH
+-19.829419,-43.961661,60,"Av. Dom Pedro I, 1856 (Pista MOVE)",,centro/bairro,,PBH
+-19.840675,-43.967386,30,"Av. Dom Pedro I, oposto ao 402 (Pista MOVE)",,bairro/centro,,PBH
+-19.844325,-43.966256,30,"Av. Dom Pedro I, 15 (Pista MOVE)",,centro/bairro,,PBH
+-19.849281,-43.965356,60,"Av. Presidente Antônio Carlos, oposto ao 8281",,centro/bairro,,PBH
+-19.849603,-43.965155,60,"Av. Presidente Antônio Carlos, oposto ao 8271 (Pista MOVE)",,centro/bairro,,PBH
+-19.849483,-43.96565,60,"Av. Presidente Antônio Carlos, 8281 (Pista MOVE)",,bairro/centro,,PBH
+-19.930914,-43.969985,60,"Av. Amazonas, 3960",,centro/bairro,,PBH
+-19.931027,-43.970073,60,"Av. Amazonas, 3995",,bairro/centro,,PBH
+-19.970345,-43.997071,60,"Av. Waldyr Soeiro Emrich, 437",,Barreiro/Betânia,,PBH
+-19.970584,-43.998622,60,"Av. Waldyr Soeiro Emrich, oposto ao 498",,Betânia/Barreiro,,PBH
+-19.956058,-43.958044,60,"Av. Raja Gabaglia, 2226",,centro/bairro,,PBH
+-19.930579,-43.981525,60,"Av. Amazonas, nº 5.385",,Bairro/Centro,,PBH
+-19.935176,-43.993657,60,"Av. Amazonas, nº 6.825",,Bairro/Centro,,PBH
+-19.938265,-43.999908,60,"Av. Amazonas, nº 7.675",,Bairro/Centro,,PBH
+-19.917191,-43.965445,60,"Av. Teresa Cristina, nº 888",,Centro/Bairro,,PBH
+-19.923478,-43.978253,60,"Av. Teresa Cristina, a 100 metros da rua Costa Senna",,Centro/Bairro,,PBH
+-19.893841,-43.924245,60,"Av. José Cândido da Silveira, 330",,Centro/Bairro,,PBH
+-19.885923,-43.917939,60,"Av. José Cândido da Silveira, a 416 metros da Rua João das Chagas",,Bairro/Centro,,PBH
+-19.879403,-43.917536,60,"Av. Pastor Anselmo Silvestre, a 34 metros da Rua Patolândia",,São Paulo/Santa Inês,,PBH
+-19.879111,-43.917569,60,"Av. Pastor Anselmo Silvestre, a 57 metros da Rua Onisio",,Santa Inês/São Paulo,,PBH
+-19.844931,-43.966063,60,"Av. Dom Pedro I, esquina com Rua Luís Bento",,Centro/Bairro,,PBH
+-19.860449,-43.962948,60,"Av. Antônio Abrahão Caram, 242",,Liberdade/São Luiz,,PBH
+-19.914202,-43.995486,40,"Av. Ivaí, 214",,Centro/Bairro,,PBH
+-19.97383,-44.013397,60,"Av. Olinto Meireles, 308",,Barreiro/Cardoso,,PBH
+-19.973775,-44.013182,60,"Av. Olinto Meireles, oposto ao 316",,Cardoso/Barreiro,,PBH
+-19.839151,-43.936737,70,"Av. Cristiano Machado, 10040",,centro/bairro,,PBH
+-19.839147,-43.936732,70,"Av. Cristiano Machado, 10040",,centro/bairro,,PBH
+-19.826991,-43.94295,70,"Av. Cristiano Machado, 11076",,centro/bairro,,PBH
+-19.826987,-43.942946,70,"Av. Cristiano Machado, 11076",,centro/bairro,,PBH
+-19.956292,-43.957743,60,"Av. Raja Gabaglia, 2271",,bairro/centro,,PBH
+-19.919906,-43.920696,60,"Av. dos Andradas,oposto ao 3000",,bairro/centro,,PBH
+-19.900876,-43.993864,50,"Av. João XXIII, 1233",,Jardim Alvorada/Alípio de Melo,,PBH
+-19.901045,-43.993888,50,"Av. João XXIII, oposto ao 1233",,Alípio de Melo/Jardim Alvorada,,PBH
+-19.925196,-44.004489,40,"Av. Vereador Cicero Ildefonso, 403",,bairro/centro,,PBH
+-19.925157,-44.002693,40,"Av. Vereador Cicero Ildefonso, 953",,bairro/centro,,PBH
+-19.947907,-43.987246,60,"Av. Teresa Cristina, 6468",,centro/bairro,,PBH
+-19.947893,-43.986807,60,"Av. Teresa Cristina, 8099",,bairro/centro,,PBH
+-19.873338,-43.976827,60,"Av. Presidente Carlos Luz, oposto ao 4269",,centro/bairro,,PBH
+-19.882494,-43.975364,60,"Av. Presidente Carlos Luz, 3553",,bairro/centro,,PBH
+-19.882477,-43.975236,60,"Av. Presidente Carlos Luz, 4156",,centro/bairro,,PBH
+-19.931468,-43.993798,60,"Av. Presidente Juscelino Kubitschek, 5195 - Pista Interna",,Contagem/Belo Horizonte,,PBH
+-19.932207,-43.994456,60,"Av. Presidente Juscelino Kubitschek, 5190",,Belo Horizonte/Contagem,,PBH
+-19.934638,-44.004607,60,"Av. Presidente Juscelino Kubitschek, 6585 - Pista Externa",,Contagem/Belo Horizonte,,PBH
+-19.906626,-43.943633,60,"Av. Presidente Antônio Carlos, 561",,bairro/centro,,PBH
+-19.896795,-43.948771,60,"Av. Presidente Antônio Carlos, 1694 (Pista MOVE)",,centro/bairro,,PBH
+-19.881957,-43.951021,60,"Av. Presidente Antônio Carlos, 3451 (Pista MOVE)",,bairro/centro,,PBH
+-19.874018,-43.953789,60,"Av. Presidente Antônio Carlos, oposto ao 4013 (Pista MOVE)",,centro/bairro,,PBH
+-19.932824,-44.019719,60,"Av. Presidente Juscelino Kubitschek, 7201 - Pista Externa",,Contagem/Belo Horizonte,,PBH
+-19.932725,-44.01978,60,"Av. Presidente Juscelino Kubitschek, 7201 - Pista Interna",,Contagem/Belo Horizonte,,PBH
+-19.865566,-43.956865,60,"Av. Presidente Antônio Carlos, 6472",,Centro/Bairro,,PBH
 -10.011852,-67.773819,0,BR-364 (AC),122.11,,,DNIT (sem data de início)
 -10.011417,-67.794678,0,BR-364 (AC),123.83,,,DNIT (sem data de início)
 -10.010705,-67.845244,0,BR-364 (AC),131.42,,,DNIT (sem data de início)
@@ -1975,7 +1975,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -11.672696,-38.998113,0,BR-116 (BA),359.74,,,DNIT
 -12.188021,-38.965111,0,BR-116 (BA),418.25,,,DNIT
 -12.192059,-38.965166,0,BR-116 (BA),418.72,,,DNIT
--12.199676,-38.96571,0,BR-116 (BA),420.00,,,DNIT
+-12.199676,-38.96571,60,BR-116 (BA),420.00,,,DNIT
 -12.200427,-38.965128,0,BR-116 (BA),420.07,,,DNIT
 -12.224384,-38.965215,0,BR-116 (BA),422.37,,,DNIT
 -12.530323,-39.412158,0,BR-116 (BA),481.80,,,DNIT
@@ -3525,6 +3525,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -18.758828,-41.159154,60,,,,2026-12-06,OpenStreetMap
 -15.828758,-47.827159,60,,,,2026-01-17,OpenStreetMap
 -21.606493,-45.580098,60,,,,2022-12-05,OpenStreetMap
+-21.597049,-45.439136,60,,,,2026-12-22,OpenStreetMap
 -19.947857,-43.935165,0,,,,2023-02-11,OpenStreetMap
 -19.888967,-43.967477,60,,,,2026-01-23,OpenStreetMap
 -19.869973,-43.839326,40,,,,2026-01-23,OpenStreetMap
@@ -3577,7 +3578,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -9.424627,-40.519844,50,,,,2025-11-11,OpenStreetMap
 -20.382578,-45.676083,40,,,,2025-02-04,OpenStreetMap
 -10.971643,-38.791996,40,,,,2026-09-26,OpenStreetMap
--21.612385,-45.428885,80,,,,2020-08-18,OpenStreetMap
+-21.612385,-45.428885,80,,,,2026-12-22,OpenStreetMap
 -19.584352,-46.943995,0,,,,2026-05-15,OpenStreetMap
 -19.608363,-46.940003,50,,,,2022-01-19,OpenStreetMap
 -19.608351,-46.940109,50,,,,2022-01-19,OpenStreetMap
@@ -3615,7 +3616,6 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -21.921387,-43.321937,70,,,,2026-01-23,OpenStreetMap
 -21.554383,-42.677127,60,,,,2026-09-27,OpenStreetMap
 -22.066682,-45.037771,80,,,,2023-04-25,OpenStreetMap
--20.948794,-43.796549,60,,,,2021-07-20,OpenStreetMap
 -20.741884,-43.800411,60,,,,2026-01-17,OpenStreetMap
 -20.629591,-43.810129,60,,,,2020-09-25,OpenStreetMap
 -20.635626,-43.813553,60,,,,2021-07-20,OpenStreetMap
@@ -3699,7 +3699,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.809541,-44.044876,60,,,,2026-01-23,OpenStreetMap
 -15.843182,-47.850466,0,,,,2015-04-24,OpenStreetMap
 -15.843499,-47.8505,70,,,,2023-03-14,OpenStreetMap
--19.978861,-43.947992,60,,,,2026-01-23,OpenStreetMap
+-19.978861,-43.947992,60,,,,2026-12-22,OpenStreetMap
 -20.756826,-41.193889,40,,,,2026-12-19,OpenStreetMap
 -20.500412,-40.363292,80,,,,2023-05-07,OpenStreetMap
 -20.500513,-40.363271,80,,,,2020-08-04,OpenStreetMap
@@ -3734,6 +3734,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.996627,-40.414262,60,,,,2023-01-23,OpenStreetMap
 -19.912735,-43.972647,60,,,,2026-01-23,OpenStreetMap
 -19.961713,-42.913337,0,,,,2020-05-26,OpenStreetMap
+-21.465759,-43.561219,40,,,,2026-12-22,OpenStreetMap
 -19.927146,-43.95282,60,,,,2026-01-23,OpenStreetMap
 -19.930384,-43.980621,60,,,,2026-01-23,OpenStreetMap
 -19.930804,-43.96318,60,,,,2015-10-25,OpenStreetMap
@@ -3755,22 +3756,19 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.00805,-48.454,60,,,,2020-10-27,OpenStreetMap
 -19.012822,-48.462512,60,,,,2020-10-27,OpenStreetMap
 -16.03993,-47.979915,60,,,,2026-11-30,OpenStreetMap
--20.947401,-43.798014,60,,,,2015-12-23,OpenStreetMap
--20.22183,-43.971201,100,,,,2015-12-25,OpenStreetMap
+-20.947401,-43.798014,40,,,,2026-12-22,OpenStreetMap
+-20.22183,-43.971201,80,,,,2026-12-22,OpenStreetMap
 -20.266595,-43.956208,60,,,,2026-10-02,OpenStreetMap
 -20.353798,-43.911506,60,,,,2026-10-03,OpenStreetMap
 -20.357576,-43.909841,80,,,,2023-02-10,OpenStreetMap
 -20.374797,-43.907868,80,,,,2020-09-10,OpenStreetMap
--20.403529,-43.897248,60,,,,2020-09-10,OpenStreetMap
--20.521001,-43.831431,60,,,,2020-06-17,OpenStreetMap
--20.556942,-43.814177,60,,,,2021-07-26,OpenStreetMap
+-20.403529,-43.897248,60,,,,2026-12-22,OpenStreetMap
+-20.521001,-43.831431,60,,,,2026-12-22,OpenStreetMap
 -20.601281,-43.806526,30,,,,2026-10-03,OpenStreetMap
 -20.658317,-43.802635,60,,,,2017-08-10,OpenStreetMap
 -21.436452,-43.553594,50,,,,2025-01-30,OpenStreetMap
--21.451758,-43.557859,60,,,,2020-11-24,OpenStreetMap
--21.458561,-43.558958,60,,,,2025-01-30,OpenStreetMap
--21.462625,-43.562533,0,,,,2020-11-24,OpenStreetMap
--21.465623,-43.561512,60,,,,2025-01-30,OpenStreetMap
+-21.458561,-43.558958,40,,,,2026-12-22,OpenStreetMap
+-21.462625,-43.562533,40,,,,2026-12-22,OpenStreetMap
 -21.476585,-43.545972,60,,,,2020-08-08,OpenStreetMap
 -21.525742,-43.520338,60,,,,2026-01-23,OpenStreetMap
 -21.548233,-43.507808,40,,,,2026-09-11,OpenStreetMap
@@ -3785,7 +3783,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.973099,-43.989747,80,,,,2026-01-23,OpenStreetMap
 -20.263278,-43.958581,60,,,,2026-10-02,OpenStreetMap
 -20.345938,-43.923603,60,,,,2020-09-14,OpenStreetMap
--20.435553,-43.848334,80,,,,2026-11-14,OpenStreetMap
+-20.435553,-43.848334,80,,,,2026-12-22,OpenStreetMap
 -20.441007,-43.840972,60,,,,2026-10-03,OpenStreetMap
 -19.930143,-40.40623,60,,,,2020-07-09,OpenStreetMap
 -21.338884,-46.702704,60,,,,2016-04-21,OpenStreetMap
@@ -3820,15 +3818,15 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -21.025537,-44.172024,60,,,,2017-03-01,OpenStreetMap
 -21.069061,-44.208034,60,,,,2017-03-01,OpenStreetMap
 -21.364638,-45.934301,40,BR-369,,,2020-11-25,OpenStreetMap
--21.196328,-44.328878,40,,,,2020-09-08,OpenStreetMap
--21.197642,-44.331208,40,,,,2020-09-08,OpenStreetMap
+-21.196328,-44.328878,0,,,,2026-12-22,OpenStreetMap
+-21.197642,-44.331208,0,,,,2026-12-22,OpenStreetMap
 -21.212068,-45.07326,60,,,,2026-12-14,OpenStreetMap
 -21.212233,-45.074391,60,,,,2026-12-14,OpenStreetMap
 -21.233166,-45.227858,60,,,,2026-11-14,OpenStreetMap
--21.243491,-44.416718,40,,,,2017-03-01,OpenStreetMap
+-21.243491,-44.416718,0,,,,2026-12-22,OpenStreetMap
 -21.269722,-44.582112,60,,,,2020-07-01,OpenStreetMap
 -21.291485,-44.632437,40,,,,2026-12-14,OpenStreetMap
--21.295085,-44.661984,40,,,,2020-08-08,OpenStreetMap
+-21.295085,-44.661984,0,,,,2026-12-22,OpenStreetMap
 -21.36436,-45.932707,40,,,,2017-03-01,OpenStreetMap
 -19.789251,-44.070467,60,,,,2026-01-23,OpenStreetMap
 -16.878856,-43.862645,40,,,,2025-07-24,OpenStreetMap
@@ -4155,6 +4153,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -21.214064,-43.764339,50,,,,2026-01-23,OpenStreetMap
 -22.760296,-46.330936,60,,,,2024-01-06,OpenStreetMap
 -20.192708,-40.268758,60,,,,2026-01-17,OpenStreetMap
+-21.455907,-43.557959,40,,,,2026-12-22,OpenStreetMap
 -21.185692,-43.03237,0,,,,2021-01-03,OpenStreetMap
 -21.361186,-43.254297,60,,,,2026-11-16,OpenStreetMap
 -21.592135,-43.276406,60,,,,2026-10-03,OpenStreetMap
@@ -4222,8 +4221,8 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -11.796195,-37.955542,40,,,,2022-05-13,OpenStreetMap
 -16.372498,-39.570411,40,,,,2022-05-14,OpenStreetMap
 -16.849385,-42.059753,40,,,,2022-07-15,OpenStreetMap
--11.798258,-38.350432,50,,,,2022-05-30,OpenStreetMap
--11.79808,-38.350406,50,,,,2022-05-30,OpenStreetMap
+-11.798261,-38.350388,50,,,,2026-12-25,OpenStreetMap
+-11.798084,-38.350362,50,,,,2026-12-25,OpenStreetMap
 -11.295248,-41.852387,50,,,,2022-05-30,OpenStreetMap
 -16.580648,-39.556757,40,,,,2025-09-23,OpenStreetMap
 -16.58008,-39.556919,40,,,,2025-09-23,OpenStreetMap
@@ -4328,8 +4327,6 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.862869,-43.958199,0,,,,2023-02-16,OpenStreetMap
 -19.907214,-43.943594,0,,,,2023-02-16,OpenStreetMap
 -19.907194,-43.943489,0,,,,2023-02-16,OpenStreetMap
--12.211659,-38.965594,0,,,,2023-02-19,OpenStreetMap
--12.211475,-38.965594,0,,,,2023-02-19,OpenStreetMap
 -13.742569,-39.482436,60,,,,2023-03-06,OpenStreetMap
 -20.641492,-43.717471,60,,,,2023-02-24,OpenStreetMap
 -20.641687,-43.717042,60,,,,2023-02-24,OpenStreetMap
@@ -4597,7 +4594,7 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -19.797583,-44.011147,30,,,,2026-01-23,OpenStreetMap
 -19.797556,-44.010835,30,,,,2026-01-23,OpenStreetMap
 -19.802182,-44.005695,50,,,,2026-01-23,OpenStreetMap
--19.996049,-43.961112,0,,,,2026-01-23,OpenStreetMap
+-19.996049,-43.961112,80,,,,2026-12-22,OpenStreetMap
 -19.880776,-43.975816,60,,,,2026-01-23,OpenStreetMap
 -19.468427,-44.218799,60,,,,2026-01-23,OpenStreetMap
 -19.912321,-43.971582,60,,,,2026-01-23,OpenStreetMap
@@ -4913,7 +4910,6 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -12.612592,-39.568233,0,,,,2026-09-10,OpenStreetMap
 -19.926631,-44.109885,60,,,,2026-12-06,OpenStreetMap
 -16.26313,-42.409931,0,,,,2026-09-10,OpenStreetMap
--12.202856,-38.965518,0,,,,2026-09-10,OpenStreetMap
 -16.768075,-43.883595,0,,,,2026-09-10,OpenStreetMap
 -22.305183,-44.929964,0,,,,2026-09-10,OpenStreetMap
 -20.25768,-42.025068,50,,,,2026-09-12,OpenStreetMap
@@ -4998,6 +4994,15 @@ lat,lon,limite,rodovia,km,sentido,atualizado,fonte
 -18.765724,-44.452627,60,,,,2026-12-19,OpenStreetMap
 -20.770704,-40.766651,60,,,,2026-12-20,OpenStreetMap
 -19.802941,-42.13634,50,,,,2026-12-21,OpenStreetMap
+-20.949324,-43.796048,40,,,,2026-12-22,OpenStreetMap
+-20.881036,-43.802649,60,,,,2026-12-22,OpenStreetMap
+-20.556469,-43.81426,60,,,,2026-12-22,OpenStreetMap
+-21.470432,-43.548999,50,,,,2026-12-22,OpenStreetMap
+-21.680628,-43.442527,60,,,,2026-12-23,OpenStreetMap
+-21.680756,-43.442288,60,,,,2026-12-23,OpenStreetMap
+-21.491736,-43.535733,60,,,,2026-12-23,OpenStreetMap
+-12.223833,-38.965192,60,,,,2026-12-27,OpenStreetMap
+-12.223841,-38.965272,60,,,,2026-12-27,OpenStreetMap
 -13.01241,-38.491637,40,Rua Guedes Cabral x Casa de Iemanjá,,Sentido Amaralina,,Transalvador (redutor)
 -13.006086,-38.45715,40,Av. Octávio Mangabeira x Praça Nossa Senhora da Luz,,Sentido Itapuã,,Transalvador (redutor)
 -12.970784,-38.412481,70,Rua Carimbamba x próximo ao Sal e Brasa,,Sentido Pituba,,Transalvador (portátil)
